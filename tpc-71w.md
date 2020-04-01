@@ -9,4 +9,6 @@ trace logo source code:
 ad_bl_len) / mmc->read_bl_len;
 ```
 
-
+```
+./include/configs/mx6advantech_common.h:#define	CONFIG_EMMC_DEV_NUM	1
+```
